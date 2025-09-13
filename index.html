@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<style>
+    body{
+        font-family: gilroy;
+    }
+</style>
+<body>
+
+    <div class="min-h-screen flex items-center justify-center text-white px-4 bg-[linear-gradient(135deg,#377B79_-20%,#000000_150%)]">
+
+        <div class="relative w-full max-w-4xl mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-2 rounded-3xl overflow-hidden bg-[#FDFDFD] shadow-2xl">
+            <div class="p-10 flex flex-col justify-center order-2 md:order-1">
+                <h2 class="text-4xl font-bold mb-8 text-center text-[#377B79]">Sign In</h2>
+
+                <form>
+                <div class="mb-6">
+                    <label class="block text-gray-600 text-sm font-medium mb-2" for="mobile">Mobile Number</label>
+                    <div class="flex">
+                    <div class="relative flex-grow">
+                        <input class="w-full pl-4 text-sm pr-4 py-3 border-2 border-[#377B79] rounded-l-lg focus:outline-none text-gray-600 placeholder:text-gray-400"
+                            id="mobile" name="mobile" placeholder="Mobile Number" type="text" />
+                    </div>
+                    <button class="bg-[#377B79] text-white px-6 py-3 rounded-r-lg hover:bg-opacity-90 transition-colors duration-300 text-sm"
+                            type="button">Send OTP</button>
+                    </div>
+                </div>
+                <div class="mb-6">
+                    <label class="block text-gray-600 text-sm font-medium mb-2" for="otp">OTP</label>
+                    <div class="relative">
+                    <input class="w-full pl-4 text-sm pr-4 py-3 border-2 border-[#377B79] rounded-lg focus:outline-none text-gray-600 placeholder:text-gray-400"
+                            id="otp" name="otp" placeholder="Enter your OTP" type="text" />
+                    </div>
+                    <div class="text-right mt-2">
+                    <a class="text-xs text-[#377B79] hover:underline" href="#">Resend OTP</a>
+                    </div>
+                </div>
+                <div class="flex items-center justify-between mb-8">
+                    <div class="flex items-center">
+                    <input class="h-4 w-4 text-[#377B79] cursor-pointer focus:ring-[#E69639] border-gray-500 rounded bg-transparent"
+                            id="remember-me" name="remember-me" type="checkbox" />
+                    <label class="ml-2 block text-sm text-[#377B79]" for="remember-me">
+                        Remember me
+                    </label>
+                    </div>
+                </div>
+                <div>
+                    <button class="w-full cursor-pointer bg-[#E69639] text-white py-3 px-4 rounded-lg hover:bg-opacity-90 transition-all duration-300 shadow-lg hover:shadow-[#E69639]/20 transform hover:-translate-y-0.5"
+                            type="submit">
+                    Sign In
+                    </button>
+                </div>
+                </form>
+
+                <p class="mt-8 text-center text-sm text-gray-600">
+                Don't have an account? <a class="font-medium text-[#377B79] hover:underline" href="#">Sign Up</a>
+                </p>
+            </div>
+            <div class="bg-[#377B79] p-10 flex flex-col justify-center text-white text-center order-1 md:order-2">
+                <div class="flex items-center justify-center space-x-[-30px] mb-8">
+                <div class="w-28 h-28 rounded-full bg-[#E69639] opacity-70"></div>
+                <div class="w-36 h-36 rounded-full bg-[#1A3E3C] opacity-60"></div>
+                </div>
+                <h2 class="text-3xl font-bold mb-3">WELCOME TO NEARPROP</h2>
+                <p class="text-sm leading-relaxed opacity-80">
+                Discover a new era of real estate. Your dream property is just a few clicks away.
+                </p>
+            </div>
+
+            </div>
+        </div>
+    </div>
+
+    <div class="property-list h-[100%] w-full flex items-center flex-col pt-24 pb-20 gap-12">
+        <div class="property-head flex flex-col gap-4">
+            <h1 class="text-center text-5xl font-poppins font-bold text-[#377B79]">Discover Our Featured Listings</h1>
+            <p class="text-xl w-[50vw] text-center leading-6">Explore our curated selection of premium properties, showcasing the best in residential and commercial real estate.</p>
+        </div>
+        <div class="property-cards flex items-center justify-center gap-12">
+            <div onclick="window.location.href='./propertydetails.html';"  class="property-card cursor-pointer hover:scale-[1.02] transition-all duration-300 h-100 w-80 overflow-hidden rounded-xl shadow-lg">
+                <div class="part1 relative h-64 p-4 flex flex-col justify-between bg-cover bg-center bg-[linear-gradient(to_top,rgba(0,0,0,0.9),transparent),url(https://lh3.googleusercontent.com/aida-public/AB6AXuDjKQPv7V2p3WqsEAdLcH0ukSaHMJcT5UE4sFuwd6XoljZhxGIAX5TwMfNS6mMNZwXVHfuxDLPOXdK3aMQaqEWGx2mKiasgAaVMQIgir7U9DRZFv3AAOho9yApliUu1ze25Kta7pkseATJlWEBV_6IPEBiD-XT9kHJEDuzhLcSZOLa1nHMIzlO3Jmopc_PGgEJ5-PYuJpKcS98J2FHBJ_OWPwoLOBufX79FKKH9flIE08y2IsPP6bPXQtdql9MkTICC_HyfV4easUY)]">
+                    <div class="part1-top flex gap-2">
+                        <button class="bg-[#E69639] pt-1 pb-1 pr-3 pl-3 text-[10px] text-[#FDFDFD] tracking-widest rounded-full">FEATURED</button>
+                        <button class="bg-[#377B79] pt-1 pb-1 pr-3 pl-3 text-[10px] text-[#FDFDFD] tracking-widest rounded-full">FOR SALE</button>
+                    </div>
+                    <div class="part1-bottom p-2">
+                        <h2 class="text-xl w-60 mb-2 leading-5 font-bold tracking-wider text-[#FDFDFD]">Prime Downtown Office Space</h2>
+                        <p class="text-[#FDFDFD] text-xs tracking-wider">Main Road</p>
+                    </div>
+                </div>
+                <div class="part2 p-6 flex flex-col gap-4">
+                    <div class="property-info flex gap-8">
+                        <div class="info flex items-center gap-2">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 32 32" fill="#377B79" stroke="#377B79"><path fill="#377B79" stroke-width="1" d="M6 6C4.355 6 3 7.355 3 9v6.781c-.61.551-1 1.34-1 2.219v9h5v-2h18v2h5v-9c0-.879-.39-1.668-1-2.219V9c0-1.645-1.355-3-3-3zm0 2h20c.555 0 1 .445 1 1v6h-2v-1c0-1.645-1.355-3-3-3h-4c-.766 0-1.469.3-2 .781A2.984 2.984 0 0 0 14 11h-4c-1.645 0-3 1.355-3 3v1H5V9c0-.555.445-1 1-1zm4 5h4c.555 0 1 .445 1 1v1H9v-1c0-.555.445-1 1-1zm8 0h4c.555 0 1 .445 1 1v1h-6v-1c0-.555.445-1 1-1zM5 17h22c.555 0 1 .445 1 1v7h-1v-2H5v2H4v-7c0-.555.445-1 1-1z"/></svg>
+                            <p class="font-semibold text-sm text-gray-600">4</p>
+                        </div>
+                        <div class="info flex items-center gap-2">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 32 32" fill="#377B79" stroke="#377B79"><path fill="#377B79" stroke-width="1" d="M26 4c-2.21 0-4 1.79-4 4h-2v2h6V8h-2c0-1.191.809-2 2-2c1.191 0 2 .809 2 2v6H1v2h1.188l1.53 7.594v.031a3.062 3.062 0 0 0 2 2.219L5 28h2l.656-2h16.688L25 28h2l-.719-2.156c1.047-.32 1.86-1.16 2.094-2.219v-.031L29.813 16H31v-2h-1V8c0-2.21-1.79-4-4-4zM4.219 16h23.593l-1.406 7.219c-.117.433-.484.781-1 .781H6.688c-.536 0-.899-.355-1-.813z"/></svg>
+                            <p class="font-semibold text-sm text-gray-600">3</p>
+                        </div>
+                        <div class="info flex items-center gap-2">
+                            <img class="h-4" src="https://img.icons8.com/?size=100&id=A87B8yljcHXw&format=png&color=377B79" alt="">
+                            <p class="font-semibold text-sm text-gray-600">3500 sq.ft</p>
+                        </div>
+                    </div>
+                    <div class="property-info text-[#E69639] font-bold tracking-wider text-xs ">
+                        <p>OFFICE SPACE</p>
+                    </div>
+                    <div class="property-info flex items-center justify-between border-t-1 border-gray-300 pt-4 text-xs">
+                        <div class="user-info flex items-center justify-center gap-2">
+                            <img class="h-4" src="https://img.icons8.com/?size=100&id=3nDVjUhArCFS&format=png&color=9CA3AF" alt="">
+                            <p class="text-gray-400  tracking-wider">Aniket</p>
+                        </div>
+                        <div class="date flex items-center justify-center gap-2">
+                            <img class="h-4" src="https://img.icons8.com/?size=100&id=RR492PvCVPNO&format=png&color=9CA3AF" alt="">
+                            <p class="text-gray-400  tracking-wider">08/12/24</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div onclick="window.location.href='./propertydetails.html';" class="property-card cursor-pointer hover:scale-[1.02] transition-all duration-300 h-100 w-80 overflow-hidden rounded-xl shadow-lg">
+                <div class="part1 relative h-64 p-4 flex flex-col justify-between bg-cover bg-center bg-[linear-gradient(to_top,rgba(0,0,0,0.9),transparent),url(https://lh3.googleusercontent.com/aida-public/AB6AXuDjKQPv7V2p3WqsEAdLcH0ukSaHMJcT5UE4sFuwd6XoljZhxGIAX5TwMfNS6mMNZwXVHfuxDLPOXdK3aMQaqEWGx2mKiasgAaVMQIgir7U9DRZFv3AAOho9yApliUu1ze25Kta7pkseATJlWEBV_6IPEBiD-XT9kHJEDuzhLcSZOLa1nHMIzlO3Jmopc_PGgEJ5-PYuJpKcS98J2FHBJ_OWPwoLOBufX79FKKH9flIE08y2IsPP6bPXQtdql9MkTICC_HyfV4easUY)]">
+                    <div class="part1-top flex gap-2">
+                        <button class="bg-[#E69639] pt-1 pb-1 pr-3 pl-3 text-[10px] text-[#FDFDFD] tracking-widest rounded-full">FEATURED</button>
+                        <button class="bg-[#377B79] pt-1 pb-1 pr-3 pl-3 text-[10px] text-[#FDFDFD] tracking-widest rounded-full">FOR SALE</button>
+                    </div>
+                    <div class="part1-bottom p-2">
+                        <h2 class="text-xl w-60 mb-2 leading-5 font-bold tracking-wider text-[#FDFDFD]">Prime Downtown Office Space</h2>
+                        <p class="text-[#FDFDFD] text-xs tracking-wider">Main Road</p>
+                    </div>
+                </div>
+                <div class="part2 p-6 flex flex-col gap-4">
+                    <div class="property-info flex gap-8">
+                        <div class="info flex items-center gap-2">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 32 32" fill="#377B79" stroke="#377B79"><path fill="#377B79" stroke-width="1" d="M6 6C4.355 6 3 7.355 3 9v6.781c-.61.551-1 1.34-1 2.219v9h5v-2h18v2h5v-9c0-.879-.39-1.668-1-2.219V9c0-1.645-1.355-3-3-3zm0 2h20c.555 0 1 .445 1 1v6h-2v-1c0-1.645-1.355-3-3-3h-4c-.766 0-1.469.3-2 .781A2.984 2.984 0 0 0 14 11h-4c-1.645 0-3 1.355-3 3v1H5V9c0-.555.445-1 1-1zm4 5h4c.555 0 1 .445 1 1v1H9v-1c0-.555.445-1 1-1zm8 0h4c.555 0 1 .445 1 1v1h-6v-1c0-.555.445-1 1-1zM5 17h22c.555 0 1 .445 1 1v7h-1v-2H5v2H4v-7c0-.555.445-1 1-1z"/></svg>
+                            <p class="font-semibold text-sm text-gray-600">4</p>
+                        </div>
+                        <div class="info flex items-center gap-2">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 32 32" fill="#377B79" stroke="#377B79"><path fill="#377B79" stroke-width="1" d="M26 4c-2.21 0-4 1.79-4 4h-2v2h6V8h-2c0-1.191.809-2 2-2c1.191 0 2 .809 2 2v6H1v2h1.188l1.53 7.594v.031a3.062 3.062 0 0 0 2 2.219L5 28h2l.656-2h16.688L25 28h2l-.719-2.156c1.047-.32 1.86-1.16 2.094-2.219v-.031L29.813 16H31v-2h-1V8c0-2.21-1.79-4-4-4zM4.219 16h23.593l-1.406 7.219c-.117.433-.484.781-1 .781H6.688c-.536 0-.899-.355-1-.813z"/></svg>
+                            <p class="font-semibold text-sm text-gray-600">3</p>
+                        </div>
+                        <div class="info flex items-center gap-2">
+                            <img class="h-4" src="https://img.icons8.com/?size=100&id=A87B8yljcHXw&format=png&color=377B79" alt="">
+                            <p class="font-semibold text-sm text-gray-600">3500 sq.ft</p>
+                        </div>
+                    </div>
+                    <div class="property-info text-[#E69639] font-bold tracking-wider text-xs ">
+                        <p>OFFICE SPACE</p>
+                    </div>
+                    <div class="property-info flex items-center justify-between border-t-1 border-gray-300 pt-4 text-xs">
+                        <div class="user-info flex items-center justify-center gap-2">
+                            <img class="h-4" src="https://img.icons8.com/?size=100&id=3nDVjUhArCFS&format=png&color=9CA3AF" alt="">
+                            <p class="text-gray-400  tracking-wider">Aniket</p>
+                        </div>
+                        <div class="date flex items-center justify-center gap-2">
+                            <img class="h-4" src="https://img.icons8.com/?size=100&id=RR492PvCVPNO&format=png&color=9CA3AF" alt="">
+                            <p class="text-gray-400  tracking-wider">08/12/24</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div onclick="window.location.href='./propertydetails.html';" class="property-card cursor-pointer hover:scale-[1.02] transition-all duration-300 h-100 w-80 overflow-hidden rounded-xl shadow-lg">
+                <div class="part1 relative h-64 p-4 flex flex-col justify-between bg-cover bg-center bg-[linear-gradient(to_top,rgba(0,0,0,0.9),transparent),url(https://lh3.googleusercontent.com/aida-public/AB6AXuDjKQPv7V2p3WqsEAdLcH0ukSaHMJcT5UE4sFuwd6XoljZhxGIAX5TwMfNS6mMNZwXVHfuxDLPOXdK3aMQaqEWGx2mKiasgAaVMQIgir7U9DRZFv3AAOho9yApliUu1ze25Kta7pkseATJlWEBV_6IPEBiD-XT9kHJEDuzhLcSZOLa1nHMIzlO3Jmopc_PGgEJ5-PYuJpKcS98J2FHBJ_OWPwoLOBufX79FKKH9flIE08y2IsPP6bPXQtdql9MkTICC_HyfV4easUY)]">
+                    <div class="part1-top flex gap-2">
+                        <button class="bg-[#E69639] pt-1 pb-1 pr-3 pl-3 text-[10px] text-[#FDFDFD] tracking-widest rounded-full">FEATURED</button>
+                        <button class="bg-[#377B79] pt-1 pb-1 pr-3 pl-3 text-[10px] text-[#FDFDFD] tracking-widest rounded-full">FOR SALE</button>
+                    </div>
+                    <div class="part1-bottom p-2">
+                        <h2 class="text-xl w-60 mb-2 leading-5 font-bold tracking-wider text-[#FDFDFD]">Prime Downtown Office Space</h2>
+                        <p class="text-[#FDFDFD] text-xs tracking-wider">Main Road</p>
+                    </div>
+                </div>
+                <div class="part2 p-6 flex flex-col gap-4">
+                    <div class="property-info flex gap-8">
+                        <div class="info flex items-center gap-2">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 32 32" fill="#377B79" stroke="#377B79"><path fill="#377B79" stroke-width="1" d="M6 6C4.355 6 3 7.355 3 9v6.781c-.61.551-1 1.34-1 2.219v9h5v-2h18v2h5v-9c0-.879-.39-1.668-1-2.219V9c0-1.645-1.355-3-3-3zm0 2h20c.555 0 1 .445 1 1v6h-2v-1c0-1.645-1.355-3-3-3h-4c-.766 0-1.469.3-2 .781A2.984 2.984 0 0 0 14 11h-4c-1.645 0-3 1.355-3 3v1H5V9c0-.555.445-1 1-1zm4 5h4c.555 0 1 .445 1 1v1H9v-1c0-.555.445-1 1-1zm8 0h4c.555 0 1 .445 1 1v1h-6v-1c0-.555.445-1 1-1zM5 17h22c.555 0 1 .445 1 1v7h-1v-2H5v2H4v-7c0-.555.445-1 1-1z"/></svg>
+                            <p class="font-semibold text-sm text-gray-600">4</p>
+                        </div>
+                        <div class="info flex items-center gap-2">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 32 32" fill="#377B79" stroke="#377B79"><path fill="#377B79" stroke-width="1" d="M26 4c-2.21 0-4 1.79-4 4h-2v2h6V8h-2c0-1.191.809-2 2-2c1.191 0 2 .809 2 2v6H1v2h1.188l1.53 7.594v.031a3.062 3.062 0 0 0 2 2.219L5 28h2l.656-2h16.688L25 28h2l-.719-2.156c1.047-.32 1.86-1.16 2.094-2.219v-.031L29.813 16H31v-2h-1V8c0-2.21-1.79-4-4-4zM4.219 16h23.593l-1.406 7.219c-.117.433-.484.781-1 .781H6.688c-.536 0-.899-.355-1-.813z"/></svg>
+                            <p class="font-semibold text-sm text-gray-600">3</p>
+                        </div>
+                        <div class="info flex items-center gap-2">
+                            <img class="h-4" src="https://img.icons8.com/?size=100&id=A87B8yljcHXw&format=png&color=377B79" alt="">
+                            <p class="font-semibold text-sm text-gray-600">3500 sq.ft</p>
+                        </div>
+                    </div>
+                    <div class="property-info text-[#E69639] font-bold tracking-wider text-xs ">
+                        <p>OFFICE SPACE</p>
+                    </div>
+                    <div class="property-info flex items-center justify-between border-t-1 border-gray-300 pt-4 text-xs">
+                        <div class="user-info flex items-center justify-center gap-2">
+                            <img class="h-4" src="https://img.icons8.com/?size=100&id=3nDVjUhArCFS&format=png&color=9CA3AF" alt="">
+                            <p class="text-gray-400  tracking-wider">Aniket</p>
+                        </div>
+                        <div class="date flex items-center justify-center gap-2">
+                            <img class="h-4" src="https://img.icons8.com/?size=100&id=RR492PvCVPNO&format=png&color=9CA3AF" alt="">
+                            <p class="text-gray-400  tracking-wider">08/12/24</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js" integrity="sha512-NcZdtrT77bJr4STcmsGAESr06BYGE8woZdSdEgqnpyqac7sugNO+Tr4bGwGF3MsnEkGKhU2KL2xh6Ec+BqsaHA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js" integrity="sha512-P2IDYZfqSwjcSjX0BKeNhwRUH8zRPGlgcWl5n6gBLzdi4Y5/0O4zaXrtO4K9TZK6Hn1BenYpKowuCavNandERg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="script.js"></script>
+</body>
+</html>
